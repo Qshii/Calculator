@@ -1,12 +1,80 @@
-# React + Vite
+# Calculator App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive calculator built with React and Vite.
 
-Currently, two official plugins are available:
+![Calculator Screenshot](public/vite.svg)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
+- Basic arithmetic operations: addition, subtraction, multiplication, division
+- Responsive and clean UI
+- Keyboard and button input support
+- Real-time calculation display
 
-## Expanding the ESLint configuration
+## Demo
+Open `index.html` in your browser or run the app locally (see below).
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Getting Started
+
+### Prerequisites
+- [Node.js](https://nodejs.org/) (v16 or higher recommended)
+- [npm](https://www.npmjs.com/) or [yarn](https://yarnpkg.com/)
+
+### Installation
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/yourusername/calculator.git
+   cd calculator
+   ```
+2. Install dependencies:
+   ```bash
+   npm install
+   # or
+   yarn install
+   ```
+
+### Running Locally
+Start the development server:
+```bash
+npm run dev
+# or
+yarn dev
+```
+Visit [http://localhost:5173](http://localhost:5173) in your browser.
+
+### Building for Production
+```bash
+npm run build
+# or
+yarn build
+```
+The production-ready files will be in the `dist/` folder.
+
+## Project Structure
+```
+calculator/
+├── public/
+│   └── vite.svg
+├── src/
+│   ├── assets/
+│   ├── components/
+│   │   ├── Calculator.jsx
+│   │   └── Calculator.css
+│   ├── App.jsx
+│   ├── App.css
+│   ├── main.jsx
+│   └── index.css
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+## Contributing
+Pull requests are welcome! For major changes, please open an issue first to discuss what you would like to change.
+
+## License
+[MIT](LICENSE)
+
+---
+
+> Made with ❤️ using React and Vite.
